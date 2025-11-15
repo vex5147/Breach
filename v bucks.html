@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body style="background:black;color:#0f0;font-family:consolas;padding:20px;">
+<h2>Initializing breach...</h2>
+<pre id="log"></pre>
+
+<script>
+const lines = [
+  "Connecting to server...",
+  "Bypassing firewall...",
+  "Decrypting password...",
+  "Access granted.",
+  "Downloading malware..."
+];
+
+let i = 0;
+
+function addLine() {
+  if (i < lines.length) {
+    document.getElementById('log').textContent += lines[i] + "\n";
+    i++;
+    setTimeout(addLine, 1000);
+  }
+}
+
+addLine();
+</script>
+</body>
+</html>
